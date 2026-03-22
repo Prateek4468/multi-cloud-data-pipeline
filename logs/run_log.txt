@@ -1,0 +1,14 @@
+[2026-03-22 00:08:54] 🚀 Pipeline started...
+[2026-03-22 00:08:54] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 00:08:54] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 00:08:54] ✅ Transformation complete — saved to staging
+[2026-03-22 00:08:54] ✅ Curation complete — 0 rows saved to curated
+[2026-03-22 00:08:54] 🏁 Pipeline finished!
+
+[2026-03-22 00:09:43] 🚀 Pipeline started...
+[2026-03-22 00:09:43] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 00:09:43] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 00:09:43] ✅ Transformation complete — saved to staging
+[2026-03-22 00:09:43] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 00:09:43] 🏁 Pipeline finished!
+

@@ -1,0 +1,14 @@
+# Database file
+data/pipeline.db
+
+# Raw data files
+data/landing/
+data/staging/
+data/curated/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment
+.env
