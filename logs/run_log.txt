@@ -12,3 +12,304 @@
 [2026-03-22 00:09:43] ✅ Curation complete — 8049 rows saved to curated
 [2026-03-22 00:09:43] 🏁 Pipeline finished!
 
+[2026-03-22 13:28:25] 🚀 Pipeline started...
+[2026-03-22 13:28:25] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:28:25] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:28:25] ✅ Transformation complete — saved to staging
+[2026-03-22 13:28:25] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:28:25] 🏁 Pipeline finished!
+
+[2026-03-22 13:29:34] 🚀 Pipeline started...
+[2026-03-22 13:29:34] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:29:34] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:29:34] ✅ Transformation complete — saved to staging
+[2026-03-22 13:29:34] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:29:34] 🏁 Pipeline finished!
+
+[2026-03-22 13:29:40] 🚀 Pipeline started...
+[2026-03-22 13:29:40] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:29:40] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:29:40] ✅ Transformation complete — saved to staging
+[2026-03-22 13:29:40] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:29:40] 🏁 Pipeline finished!
+
+[2026-03-22 13:29:45] 🚀 Pipeline started...
+[2026-03-22 13:29:45] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:29:45] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:29:45] ✅ Transformation complete — saved to staging
+[2026-03-22 13:29:45] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:29:45] 🏁 Pipeline finished!
+
+[2026-03-22 13:29:51] 🚀 Pipeline started...
+[2026-03-22 13:29:51] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:29:51] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:29:51] ✅ Transformation complete — saved to staging
+[2026-03-22 13:29:51] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:29:51] 🏁 Pipeline finished!
+
+[2026-03-22 13:29:57] 🚀 Pipeline started...
+[2026-03-22 13:29:57] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:29:57] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:29:57] ✅ Transformation complete — saved to staging
+[2026-03-22 13:29:57] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:29:57] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:03] 🚀 Pipeline started...
+[2026-03-22 13:30:03] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:03] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:03] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:03] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:03] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:08] 🚀 Pipeline started...
+[2026-03-22 13:30:08] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:08] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:08] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:08] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:08] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:14] 🚀 Pipeline started...
+[2026-03-22 13:30:14] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:14] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:14] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:14] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:14] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:20] 🚀 Pipeline started...
+[2026-03-22 13:30:20] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:20] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:20] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:20] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:20] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:25] 🚀 Pipeline started...
+[2026-03-22 13:30:25] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:25] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:25] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:25] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:25] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:31] 🚀 Pipeline started...
+[2026-03-22 13:30:31] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:31] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:31] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:31] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:31] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:37] 🚀 Pipeline started...
+[2026-03-22 13:30:37] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:37] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:37] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:37] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:37] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:43] 🚀 Pipeline started...
+[2026-03-22 13:30:43] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:43] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:43] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:43] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:43] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:48] 🚀 Pipeline started...
+[2026-03-22 13:30:48] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:48] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:48] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:48] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:48] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:54] 🚀 Pipeline started...
+[2026-03-22 13:30:54] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:54] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:54] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:54] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:54] 🏁 Pipeline finished!
+
+[2026-03-22 13:30:59] 🚀 Pipeline started...
+[2026-03-22 13:30:59] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:30:59] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:30:59] ✅ Transformation complete — saved to staging
+[2026-03-22 13:30:59] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:30:59] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:05] 🚀 Pipeline started...
+[2026-03-22 13:31:05] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:05] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:05] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:05] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:05] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:10] 🚀 Pipeline started...
+[2026-03-22 13:31:10] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:10] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:10] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:10] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:10] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:16] 🚀 Pipeline started...
+[2026-03-22 13:31:16] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:16] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:16] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:16] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:16] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:22] 🚀 Pipeline started...
+[2026-03-22 13:31:22] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:22] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:22] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:22] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:22] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:28] 🚀 Pipeline started...
+[2026-03-22 13:31:28] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:28] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:28] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:28] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:28] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:34] 🚀 Pipeline started...
+[2026-03-22 13:31:34] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:34] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:34] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:34] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:34] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:39] 🚀 Pipeline started...
+[2026-03-22 13:31:39] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:39] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:39] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:39] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:39] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:45] 🚀 Pipeline started...
+[2026-03-22 13:31:45] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:45] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:45] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:45] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:45] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:51] 🚀 Pipeline started...
+[2026-03-22 13:31:51] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:51] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:51] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:51] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:51] 🏁 Pipeline finished!
+
+[2026-03-22 13:31:56] 🚀 Pipeline started...
+[2026-03-22 13:31:56] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:31:56] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:31:56] ✅ Transformation complete — saved to staging
+[2026-03-22 13:31:56] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:31:56] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:02] 🚀 Pipeline started...
+[2026-03-22 13:32:02] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:02] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:02] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:02] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:02] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:08] 🚀 Pipeline started...
+[2026-03-22 13:32:08] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:08] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:08] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:08] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:08] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:13] 🚀 Pipeline started...
+[2026-03-22 13:32:13] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:13] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:13] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:13] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:13] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:19] 🚀 Pipeline started...
+[2026-03-22 13:32:19] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:19] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:19] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:19] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:19] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:26] 🚀 Pipeline started...
+[2026-03-22 13:32:26] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:26] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:26] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:26] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:26] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:32] 🚀 Pipeline started...
+[2026-03-22 13:32:32] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:32] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:32] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:32] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:32] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:38] 🚀 Pipeline started...
+[2026-03-22 13:32:38] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:38] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:38] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:38] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:38] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:44] 🚀 Pipeline started...
+[2026-03-22 13:32:44] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:44] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:44] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:44] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:44] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:50] 🚀 Pipeline started...
+[2026-03-22 13:32:50] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:50] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:50] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:50] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:50] 🏁 Pipeline finished!
+
+[2026-03-22 13:32:56] 🚀 Pipeline started...
+[2026-03-22 13:32:56] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:32:56] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:32:56] ✅ Transformation complete — saved to staging
+[2026-03-22 13:32:56] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:32:56] 🏁 Pipeline finished!
+
+[2026-03-22 13:33:03] 🚀 Pipeline started...
+[2026-03-22 13:33:03] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:33:03] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:33:03] ✅ Transformation complete — saved to staging
+[2026-03-22 13:33:03] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:33:03] 🏁 Pipeline finished!
+
+[2026-03-22 13:33:09] 🚀 Pipeline started...
+[2026-03-22 13:33:09] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:33:09] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:33:09] ✅ Transformation complete — saved to staging
+[2026-03-22 13:33:09] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:33:09] 🏁 Pipeline finished!
+
+[2026-03-22 13:33:16] 🚀 Pipeline started...
+[2026-03-22 13:33:16] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:33:16] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:33:16] ✅ Transformation complete — saved to staging
+[2026-03-22 13:33:16] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:33:16] 🏁 Pipeline finished!
+
+[2026-03-22 13:33:23] 🚀 Pipeline started...
+[2026-03-22 13:33:23] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:33:23] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:33:23] ✅ Transformation complete — saved to staging
+[2026-03-22 13:33:23] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:33:23] 🏁 Pipeline finished!
+
+[2026-03-22 13:33:29] 🚀 Pipeline started...
+[2026-03-22 13:33:29] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:33:29] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:33:29] ✅ Transformation complete — saved to staging
+[2026-03-22 13:33:29] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:33:29] 🏁 Pipeline finished!
+
+[2026-03-22 13:35:14] 🚀 Pipeline started...
+[2026-03-22 13:35:14] ✅ Ingestion complete — 8049 rows loaded
+[2026-03-22 13:35:14] ✅ Validation complete — Nulls: 8049, Duplicates: 0
+[2026-03-22 13:35:14] ✅ Transformation complete — saved to staging
+[2026-03-22 13:35:14] ✅ Curation complete — 8049 rows saved to curated
+[2026-03-22 13:35:14] 🏁 Pipeline finished!
+
